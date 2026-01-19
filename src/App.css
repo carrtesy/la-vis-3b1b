@@ -1,0 +1,98 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.app {
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  background: #1a1a2e;
+}
+
+.title-overlay {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  pointer-events: none;
+}
+
+.title-overlay h1 {
+  font-size: 1.8rem;
+  margin: 0 0 4px 0;
+  background: linear-gradient(135deg, #00ff88 0%, #00ccff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.title-overlay .credit {
+  color: #666;
+  margin: 0;
+  font-size: 0.85rem;
+  pointer-events: auto;
+}
+
+.title-overlay .credit a {
+  color: #888;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.title-overlay .credit a:hover {
+  color: #00ff88;
+}
+
+.legend-overlay {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #888;
+  font-size: 13px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.dot.green {
+  background-color: #00ff88;
+}
+
+.dot.red {
+  background-color: #ff6b6b;
+}
+
+.dot.yellow {
+  background-color: #ffcc00;
+}
+
+.dot.magenta {
+  background-color: #ff00ff;
+}
+
+.dot.cyan {
+  background-color: #00ffff;
+}
+
+.dot.orange {
+  background-color: #ff8800;
+}
